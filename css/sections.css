@@ -2120,6 +2120,21 @@
   filter: brightness(1.15);
 }
 
+/* Efectos responsivos en la visualización de Sanitarios */
+@media (max-width: 1200px) {
+  .mantenimiento-dynamic-display {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .mantenimiento-spotlight-card {
+    min-height: auto;
+    padding: 1.5rem;
+  }
+  .mantenimiento-features-column {
+    max-height: none;
+  }
+}
+
 /* =====================================================
    QUIRÓFANOS & UCI (ALBERCA) - SWITCHER INTERACTIVO
    ===================================================== */
